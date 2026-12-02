@@ -16,7 +16,7 @@ from core.domains import DomainRouter
 
 def run():
     print("⚙️ FlexCore Engine Activated")
-    print("💪 Strength | 🔁 Flexibility | ⚡ High\n")
+    print("💪 Strength | 🔁 Flexibility | ⚡ High Perf\n")
 
     engine = DynamicEngine()
     router = DomainRouter(engine)
